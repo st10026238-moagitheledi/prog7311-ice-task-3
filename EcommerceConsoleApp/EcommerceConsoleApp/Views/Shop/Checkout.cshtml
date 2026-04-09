@@ -1,0 +1,29 @@
+﻿@model EcommerceConsoleApp.Models.Order
+
+<h2>Order Confirmation</h2>
+
+<p>Your order has been placed successfully!</p>
+
+@if (!Model.Items.Any())
+{
+    <p>No items in this order.</p>
+}
+else
+{
+    <h3>Order Summary:</h3>
+
+    <ul>
+        @foreach (var item in Model.Items)
+        {
+            <li>
+                @item.Product.Name x @item.Quantity = R @item.TotalPrice
+            </li>
+        }
+    </ul>
+
+    <h4>Total: R @Model.Total</h4>
+}
+
+<br />
+
+<a href="/Shop/Index">Continue Shopping</a>

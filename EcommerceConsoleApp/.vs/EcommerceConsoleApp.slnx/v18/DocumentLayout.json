@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|c:\\users\\lab_services_student\\desktop\\prog7311\\ecommerceconsoleapp\\ecommerceconsoleapp\\views\\shop\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|solutionrelative:ecommerceconsoleapp\\views\\shop\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|c:\\users\\lab_services_student\\desktop\\prog7311\\ecommerceconsoleapp\\ecommerceconsoleapp\\views\\shop\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|solutionrelative:ecommerceconsoleapp\\views\\shop\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|c:\\users\\lab_services_student\\desktop\\prog7311\\ecommerceconsoleapp\\ecommerceconsoleapp\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|solutionrelative:ecommerceconsoleapp\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|c:\\users\\lab_services_student\\desktop\\prog7311\\ecommerceconsoleapp\\ecommerceconsoleapp\\services\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|solutionrelative:ecommerceconsoleapp\\services\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|c:\\users\\lab_services_student\\desktop\\prog7311\\ecommerceconsoleapp\\ecommerceconsoleapp\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|solutionrelative:ecommerceconsoleapp\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|c:\\users\\lab_services_student\\desktop\\prog7311\\ecommerceconsoleapp\\ecommerceconsoleapp\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|solutionrelative:ecommerceconsoleapp\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|c:\\users\\lab_services_student\\desktop\\prog7311\\ecommerceconsoleapp\\ecommerceconsoleapp\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|solutionrelative:ecommerceconsoleapp\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|c:\\users\\lab_services_student\\desktop\\prog7311\\ecommerceconsoleapp\\ecommerceconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|solutionrelative:ecommerceconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|c:\\users\\lab_services_student\\desktop\\prog7311\\ecommerceconsoleapp\\ecommerceconsoleapp\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|solutionrelative:ecommerceconsoleapp\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|c:\\users\\lab_services_student\\desktop\\prog7311\\ecommerceconsoleapp\\ecommerceconsoleapp\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|solutionrelative:ecommerceconsoleapp\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|c:\\users\\lab_services_student\\desktop\\prog7311\\ecommerceconsoleapp\\ecommerceconsoleapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983A7F9D-0697-1FA7-29CD-A46542240F48}|EcommerceConsoleApp\\EcommerceConsoleApp.csproj|solutionrelative:ecommerceconsoleapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Views\\Shop\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "EcommerceConsoleApp\\Views\\Shop\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Views\\Shop\\Checkout.cshtml",
+              "RelativeToolTip": "EcommerceConsoleApp\\Views\\Shop\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T09:50:35.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Views\\Shop\\Cart.cshtml",
+              "RelativeDocumentMoniker": "EcommerceConsoleApp\\Views\\Shop\\Cart.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Views\\Shop\\Cart.cshtml",
+              "RelativeToolTip": "EcommerceConsoleApp\\Views\\Shop\\Cart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T09:38:49.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShopController.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Controllers\\ShopController.cs",
+              "RelativeDocumentMoniker": "EcommerceConsoleApp\\Controllers\\ShopController.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Controllers\\ShopController.cs",
+              "RelativeToolTip": "EcommerceConsoleApp\\Controllers\\ShopController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAEQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:35:15.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Services\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "EcommerceConsoleApp\\Services\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Services\\ProductRepository.cs",
+              "RelativeToolTip": "EcommerceConsoleApp\\Services\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:31:56.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "EcommerceConsoleApp\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Models\\Cart.cs",
+              "RelativeToolTip": "EcommerceConsoleApp\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:30:40.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "EcommerceConsoleApp\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Models\\Order.cs",
+              "RelativeToolTip": "EcommerceConsoleApp\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:28:03.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "EcommerceConsoleApp\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Models\\CartItem.cs",
+              "RelativeToolTip": "EcommerceConsoleApp\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:27:45.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "EcommerceConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Program.cs",
+              "RelativeToolTip": "EcommerceConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:22:11.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Views\\Shop\\Index.cshtml",
+              "RelativeDocumentMoniker": "EcommerceConsoleApp\\Views\\Shop\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Views\\Shop\\Index.cshtml",
+              "RelativeToolTip": "EcommerceConsoleApp\\Views\\Shop\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T09:38:20.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "EcommerceConsoleApp\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Services\\OrderService.cs",
+              "RelativeToolTip": "EcommerceConsoleApp\\Services\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:33:29.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "EcommerceConsoleApp\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\Desktop\\PROG7311\\EcommerceConsoleApp\\EcommerceConsoleApp\\Models\\Product.cs",
+              "RelativeToolTip": "EcommerceConsoleApp\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:27:29.13Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

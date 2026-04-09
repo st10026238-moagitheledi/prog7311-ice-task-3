@@ -1,0 +1,23 @@
+﻿@model EcommerceConsoleApp.Models.Cart
+
+<h2>Your Cart</h2>
+
+@if (!Model.Items.Any())
+{
+    <p>Cart is empty.</p>
+}
+else
+{
+    <ul>
+        @foreach (var item in Model.Items)
+        {
+            <li>
+                @item.Product.Name x @item.Quantity = R @item.TotalPrice
+            </li>
+        }
+    </ul>
+
+    <p>Total: R @Model.Total</p>
+
+    <a href="/Shop/Checkout">Checkout</a>
+}

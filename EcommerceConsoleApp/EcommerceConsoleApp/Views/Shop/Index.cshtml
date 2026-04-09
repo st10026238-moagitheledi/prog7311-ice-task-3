@@ -1,0 +1,15 @@
+﻿@model IEnumerable<EcommerceConsoleApp.Models.Product>
+
+<h2>Products</h2>
+
+<ul>
+    @foreach (var item in Model)
+    {
+        <li>
+            @item.Name - R @item.Price
+            <a href="/Shop/AddToCart/@item.Id">Add to Cart</a>
+        </li>
+    }
+</ul>
+
+<a href="/Shop/Cart">View Cart</a>
